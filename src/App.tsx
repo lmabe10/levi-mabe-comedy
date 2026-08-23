@@ -21,11 +21,6 @@ function App() {
       meta.content = site.seo.description;
       document.head.appendChild(meta);
     }
-
-    const ogImage = document.querySelector('meta[property="og:image"]');
-    if (ogImage) {
-      ogImage.setAttribute('content', site.images.og);
-    }
   }, []);
 
   return (
