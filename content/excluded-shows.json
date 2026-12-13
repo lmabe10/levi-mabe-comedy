@@ -1,0 +1,20 @@
+{
+  "_comment": "Shows listed under \"shows\" are hidden on levimabe.com (Levi is not on these Jeff Leeson dates). To hide another show: copy one object below, set startDate to the first night as YYYY-MM-DD (example: January 21, 2027 → 2027-01-21), and fill in city and/or venue from the listing. Matching ignores capitalization and small punctuation differences (ON vs On, St. vs St).",
+  "shows": [
+    {
+      "startDate": "2027-01-21",
+      "city": "Ottawa",
+      "venue": "Yuk Yuk's"
+    },
+    {
+      "startDate": "2027-01-29",
+      "city": "St. Catharines",
+      "venue": "Spotlight Comedy Club"
+    },
+    {
+      "startDate": "2027-04-30",
+      "city": "North Bay",
+      "venue": "Grande Event Centre"
+    }
+  ]
+}

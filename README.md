@@ -11,6 +11,7 @@ Internal package / local Wrangler name: `comedian-template-folio` (development i
    - `site.json` — name, SEO, images, social links, section copy
    - `bio.md` — biography paragraphs
    - `shows.json` — tour dates (each show needs a unique `id`; use ISO `YYYY-MM-DD` dates)
+   - `excluded-shows.json` — Jeff Leeson dates to hide (Levi is not on these); match by `startDate` plus `city` and/or `venue`
    - `videos.json` — featured + additional videos (each needs a unique `id` and a full YouTube URL)
 3. Replace images under `public/uploads/` (demo assets only — swap for the client).
 4. Update theme tokens in `src/styles/tokens.css` (colors, fonts, spacing).

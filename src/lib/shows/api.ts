@@ -1,5 +1,6 @@
 import type { ShowsApiResponse } from '@/types/shows-api';
 import { adaptApiShows } from '@/lib/shows/adapter';
+import { filterExcludedShows } from '@/lib/shows/exclude';
 import type { Show } from '@/types/content';
 
 export const DEFAULT_SHOWS_API_URL = 'https://jeffleesoncomedy.com/wp-json/jeff-shows/v1/shows';
@@ -14,5 +15,6 @@ export async function fetchTourShows(signal?: AbortSignal): Promise<Show[]> {
   }
 
   const data = (await response.json()) as ShowsApiResponse;
-  return adaptApiShows(data.shows ?? []);
+  // Levi opens for Jeff on most dates; content/excluded-shows.json hides the rest.
+  return adaptApiShows(filterExcludedShows(data.shows ?? []));
 }
